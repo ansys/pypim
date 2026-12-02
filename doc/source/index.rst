@@ -9,6 +9,9 @@
 
 .. only:: not html
 
+   PyPIM
+   =====
+
    .. include:: ../../README.rst
       :start-after: :alt: black
 
