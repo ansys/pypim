@@ -3,7 +3,14 @@
    Provide any documentation specific to your online documentation
    here.
 
-.. include:: ../../README.rst
+.. only:: html
+
+   .. include:: ../../README.rst
+
+.. only:: not html
+
+   .. include:: ../../README.rst
+      :start-after: :alt: black
 
 .. toctree::
    :hidden:
